@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="karol">
+    <title>desarrollo</title> 
+    </head>
+<body>
+    <header>
+        <h1>Pagina  principal</h1>
+    </header>
+    <section id="Contacto">
+        <h2>Contacto</h2>
+        <form action="#">
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" name="nombre" id="nombre" required>
+            <label for="email">Correo Electronico</label>
+            <input type="email" name="email" id="email"required>
+            <label for="telefono">Telefono</label>
+            <input type="tel" name="tel" id="tel" required pattern="[0-9]{10}" title="Ingresa 10 Digitos">
+            <label for="edad">Edad</label>
+            <input type="number" name="edad" id="edad" required min="17" max="100">
+            <label for="mensaje">Mensaje</label>
+            <input type="text" name="mensaje" id="mensaje">
+
+            <button type="submit">Enviar Contacto</button>
+        </form>
+    </section>
+    
+    <main>
+        <h2>Bienvenido a mi sitio web</h2>
+        <p>Esta es la pagina principal</p>
+        <p>
+            <a href="Blog.html">Ir al Blog</a>
+        </p>
+
+        <nav>
+            <h3>Navegacion Secundaria</h3>
+            <ul>
+                <li>
+                    <a href="Tutoriales.html">Tutoriales HTML</a>
+                </li>
+            </ul>
+        </nav>
+    </main>
+
+    <aside>
+        <h3>Enlaces Utiles</h3>
+        <ul>
+            <li>
+                <a href="https://developer.mozilla.org/es/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content" rel="noopener">MDN web docs</a><li>
+             </body>
+               
+        </ul>
+    </aside>
+
+
+    <header>
+        <h3>Tabla de Datos</h1>
+    </header>
+
+<section id="Datos de Contacto">
+    <h2>Datos de Contactos Registrados</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nombres y Apellidos</th>
+                <th>Telefono</th>
+                <th>Email</th>
+                <th>Mensaje</th>
+            </tr>
+        </thead>
+
+<tbody>
+    <tr>
+        <td>Karol Nicolle
+            <td>3026555458
+                <td>karoln.oficiall@gmail.com</td>
+                <td>Interesada en mas informacion</td>
+            </td>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Juan Esteban</td>
+        <td>3002398287</td>
+        <td>juan.perez@gmail.com</td>
+        <td>Solicitud</td>
+    </tr>
+
+    <tr>
+        <td>Sofia Lizeth</td>
+        <td>3109876548</td>
+        <td>sofi.gonzales@hotmail.com</td>
+        <td>Pregunta por articulo</td>
+    </tr>
+
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="5">Total de Registros: 3 Contactos</td>
+        </tr>
+    </tfoot>
+
+    </table>
+
+</section>
+
+<section id="Registro">
+    <h2>Formulario de Registro</h2>
+    <form action¨="#" method="post" novalidate >
+    <fieldset>
+        <legend>informacion Personal</legend>
+
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="50">
+
+        <label for="Apellidos">Apellidos</label>
+        <input type="text" name="Apellidos" id="Apellidos" required minlength="2" maxlength="50">
+
+    </fieldset>
+</form>
+
+</section>
+
+<fieldset>
+    <legend>informacion de Contacto</legend>
+
+    <label for="telefono">Telefono</label>
+    <input type="tel" name="telefono" id="telefono" >
+
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email">
+
+    <label for="direccion">Direccion</label>
+    <input type="text" name="direccion" id="direccion">
+
+</fieldset>
+
+<fieldset>
+    <legend>Preferencias</legend>
+
+    <label for="gustos">Gustos</label>
+    <input type="text" name="gustos" id="gustos">
+
+    <label for="edad">Edad:</label>
+    <input type="number" name="edad" id="edad" min="17">
+
+   <fieldset>
+    <legend>
+        Terminos y Condiciones</legend>
+        <label>
+            <input type="checkbox" name="Terminos" id="Terminos" required>
+            Acepto los Terminos y Condiciones
+        </label>
+
+        <label>
+            <input type="checkbox" name="newsletter" id="newsletter">
+            Deseo recibir informacionpor Email
+        </label>
+    </fieldset>
+
+</fieldset>
+
+     <button type="submit">Registrarse</button>
+
+
+
+<fieldset>
+    
+    <!-- campos relacionados-->
+    
+</fieldset>
+
+<p><a href="#top">Volver al Inicio</a></p>
+
+
+
+
+
+</body>
+<body id="top">
+</body>
+</html>
